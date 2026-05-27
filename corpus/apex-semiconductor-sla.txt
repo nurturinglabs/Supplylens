@@ -1,0 +1,103 @@
+SERVICE LEVEL AGREEMENT — SUPPLY AND DELIVERY PERFORMANCE
+
+Agreement Reference: SLA-2024-APX-001
+Parent Agreement: MSA-2024-APX-001
+Effective Date: January 1, 2024
+Review Cycle: Semi-annual
+
+PARTIES
+
+Rockwell Automation, Inc. ("Buyer")
+Apex Semiconductor Co., Ltd. ("Supplier")
+
+1. PURPOSE
+
+This Service Level Agreement ("SLA") defines the performance standards, measurement methodology, escalation procedures, and penalty provisions governing Supplier's supply and delivery obligations to Buyer for semiconductors, microcontrollers, and PLC chipsets. This SLA is incorporated by reference into and governed by the Master Supply Agreement MSA-2024-APX-001.
+
+2. LEAD TIME COMMITMENTS
+
+2.1 Standard Lead Time: Supplier commits to a standard production and delivery lead time of sixteen (16) weeks from the date of Purchase Order issuance to confirmed delivery at Buyer's Milwaukee, Wisconsin facility. Standard lead time applies to all Purchase Orders placed within Buyer's rolling 26-week forecast window.
+
+2.2 Expedited Lead Time: For Purchase Orders designated as expedited by Buyer, Supplier commits to a delivery lead time of twenty-four (24) weeks. Expedited orders are subject to a premium of up to eight percent (8%) over standard pricing as specified in Exhibit A of the Master Supply Agreement. Buyer may designate no more than fifteen percent (15%) of monthly order volume as expedited.
+
+2.3 Emergency Lead Time: In cases of production line disruption at Buyer's facilities, Supplier shall use commercially reasonable efforts to fulfill emergency orders within twelve (12) weeks. Emergency pricing premiums shall be negotiated on a case-by-case basis and shall not exceed fifteen percent (15%) over standard pricing.
+
+2.4 Lead Time Changes: Any change to committed lead times requires sixty (60) days advance written notice from Supplier. Unilateral lead time extensions without notice constitute a material breach of this SLA.
+
+3. ON-TIME DELIVERY PERFORMANCE
+
+3.1 On-Time Delivery Target: Supplier shall achieve an on-time delivery rate of no less than ninety-five percent (95%) measured monthly across all Purchase Orders. "On-time" is defined as delivery within plus or minus three (3) business days of the Delivery Date specified in the Purchase Order.
+
+3.2 Measurement: On-time delivery rate is calculated as: (Number of line items delivered on time / Total number of line items due in the measurement period) x 100.
+
+3.3 Reporting: Supplier shall provide Buyer with a monthly delivery performance report by the fifth (5th) business day of the following month. The report shall include on-time delivery rate, any late deliveries with root cause analysis, and corrective action plans for any month below target.
+
+3.4 Early Delivery: Deliveries arriving more than five (5) business days before the specified Delivery Date shall be considered non-conforming and may be refused or held at Supplier's cost pending the scheduled delivery window.
+
+4. QUALITY PERFORMANCE STANDARDS
+
+4.1 Incoming Quality Rate: Supplier shall maintain an incoming defect rate of no greater than five hundred (500) parts per million (0.05%) for all Products delivered under this Agreement, measured on a rolling three-month basis.
+
+4.2 Zero-Defect Commitment for Critical Components: For PLC chipsets designated as safety-critical in Exhibit B of the Master Supply Agreement, Supplier commits to a zero-escape defect target with 100% automated optical inspection and electrical testing prior to shipment.
+
+4.3 First Article Inspection: For any new Product introduction or significant process change, Supplier shall conduct First Article Inspection (FAI) per AS9102B standards and provide results to Buyer before commencing volume production.
+
+4.4 Counterfeit Prevention: Supplier shall implement and maintain a counterfeit parts avoidance program compliant with SAE AS5553. Supplier shall source all raw materials and sub-components exclusively from authorized manufacturers or franchised distributors.
+
+5. PENALTY PROVISIONS FOR LATE DELIVERY
+
+5.1 Late Delivery Penalties: In the event Supplier fails to deliver Products by the Delivery Date (plus the three-day grace period per Section 3.1), the following penalty structure applies:
+
+   (a) Delays of 1–14 calendar days beyond the grace period: Supplier shall issue a credit of one percent (1%) of the value of the affected Purchase Order line item per week of delay.
+
+   (b) Delays of 15–30 calendar days beyond the grace period: Credit increases to two percent (2%) of the value of the affected Purchase Order line item per week of delay, and Buyer may source the delayed Products from an alternate supplier at Supplier's expense, up to a cost differential cap of ten percent (10%) over Supplier's contracted price.
+
+   (c) Delays exceeding thirty (30) calendar days: Buyer may cancel the affected Purchase Order line items without cancellation charges, and Supplier forfeits any associated deposits or advance payments.
+
+5.2 Quality Penalty: If incoming defect rate exceeds 1,000 PPM in any calendar month, Supplier shall bear all costs associated with incoming inspection, rework, and re-testing for that month's deliveries, and shall submit a corrective action plan within ten (10) business days.
+
+5.3 Penalty Cap: Total penalties assessed under this SLA shall not exceed ten percent (10%) of the total annual contract value in any calendar year.
+
+5.4 Penalty Waiver: Penalties shall be waived for delays directly and solely caused by a valid force majeure event as defined in the Master Supply Agreement, provided Supplier has complied with the notice requirements of Section 7 of the Master Supply Agreement.
+
+6. ESCALATION PROCEDURE
+
+6.1 Level 1 — Operational Escalation: Buyer's procurement coordinator contacts Supplier's account manager. Response required within one (1) business day. Applicable for: individual late shipments, minor quality issues, documentation errors.
+
+6.2 Level 2 — Management Escalation: Buyer's Supply Chain Manager contacts Supplier's VP of Sales. Response required within two (2) business days. Applicable for: on-time delivery below 90% in any month, defect rate exceeding 500 PPM, lead time extension requests.
+
+6.3 Level 3 — Executive Escalation: Buyer's VP of Global Procurement contacts Supplier's Chief Commercial Officer. Response required within three (3) business days. Applicable for: on-time delivery below 80% for two consecutive months, any force majeure notification, contract breach, or potential supply discontinuation.
+
+6.4 Corrective Action Plans (CAPs): Any Level 2 or Level 3 escalation requires Supplier to submit a written CAP within ten (10) business days. CAPs must include root cause analysis, corrective actions, preventive measures, and timelines for implementation. Buyer reserves the right to reject inadequate CAPs and escalate to the next level.
+
+7. SUPPLY CONTINUITY AND LAST-TIME BUY
+
+7.1 Product Lifecycle Notification: Supplier shall provide a minimum of twelve (12) months advance written notice before discontinuing any Product supplied under this Agreement ("End of Life Notice").
+
+7.2 Last-Time Buy: Upon issuance of an End of Life Notice, Buyer shall have the right to place a last-time buy Purchase Order within ninety (90) days of the notice date. Supplier shall honor last-time buy orders at the current contracted price with a delivery window of up to twenty-four (24) weeks.
+
+7.3 Safety Stock: Supplier shall maintain a minimum of eight (8) weeks of safety stock for all Products classified as "Critical" in Buyer's approved vendor list. Supplier shall report current safety stock levels in the monthly performance report.
+
+8. BUSINESS CONTINUITY
+
+8.1 Dual-Source Qualification: Supplier acknowledges that Buyer may qualify a second source for any Product supplied under this Agreement. Supplier agrees to provide reasonable technical assistance to support qualification of alternate sources at Buyer's request.
+
+8.2 Disaster Recovery: Supplier shall maintain a documented business continuity plan covering production disruption scenarios including facility damage, critical equipment failure, and key personnel loss. Supplier shall provide Buyer with a summary of the plan upon request and notify Buyer of any activation of the plan within twenty-four (24) hours.
+
+9. PERFORMANCE REVIEW
+
+9.1 Quarterly Business Reviews: The parties shall conduct a Quarterly Business Review (QBR) to review delivery performance, quality trends, cost reduction initiatives, and upcoming demand changes. QBRs shall be conducted via video conference or in person at a mutually agreed location.
+
+9.2 Annual SLA Review: This SLA shall be reviewed annually no later than October 31 of each year to assess whether performance targets remain appropriate and to incorporate any changes in business requirements. Amendments to performance targets require written agreement from both parties.
+
+10. EFFECTIVE DATE AND SUPERSESSION
+
+This SLA is effective as of January 1, 2024 and supersedes any prior service level commitments between the parties related to the Products covered by Master Supply Agreement MSA-2024-APX-001.
+
+ACKNOWLEDGED AND AGREED:
+
+ROCKWELL AUTOMATION, INC.                    APEX SEMICONDUCTOR CO., LTD.
+By: _______________________                  By: _______________________
+Name: Sarah K. Lindqvist                     Name: James T. Huang
+Title: Director, Supply Chain Operations     Title: VP, Global Sales
+Date: January 1, 2024                        Date: January 1, 2024

@@ -1,0 +1,104 @@
+SERVICE LEVEL AGREEMENT — SUPPLY AND DELIVERY PERFORMANCE
+
+Agreement Reference: SLA-2024-YPC-002
+Parent Agreement: MSA-2024-YPC-002
+Effective Date: March 1, 2024
+Review Cycle: Annual
+
+PARTIES
+
+Rockwell Automation, Inc. ("Buyer")
+Yangtze Precision Components Co., Ltd. ("Supplier")
+
+1. PURPOSE AND SCOPE
+
+This Service Level Agreement ("SLA") defines measurable performance targets, reporting obligations, the returns and warranty process, and escalation procedures for Supplier's delivery of industrial sensors, electromechanical actuators, servo motors, and motion control components to Buyer. This SLA is incorporated into and subject to Master Supply Agreement MSA-2024-YPC-002.
+
+2. LEAD TIME COMMITMENTS
+
+2.1 Standard Lead Time: Supplier commits to a standard lead time of eight (8) weeks from Purchase Order issuance to FOB port of export, Wuhan, China. Buyer is responsible for arranging freight from the port of export. Total transit time from Wuhan to Milwaukee (including ocean freight and customs clearance) typically adds four (4) to six (6) weeks, which Buyer accounts for in its demand planning.
+
+2.2 Expedited Lead Time: Supplier shall use commercially reasonable efforts to fulfill expedited Purchase Orders within six (6) weeks of issuance. Expedited orders are subject to a surcharge of up to ten percent (10%) of the order value. Buyer shall designate expedited orders at the time of Purchase Order issuance.
+
+2.3 Lead Time for New Product Introductions: For new Products not previously supplied under this Agreement, Supplier shall provide a lead time quote within five (5) business days of receiving Buyer's request for quotation. Initial production lead times for new Products shall not exceed sixteen (16) weeks.
+
+2.4 Lead Time Notifications: If Supplier anticipates a delay to any committed delivery that would result in an FOB date more than five (5) business days later than the Purchase Order date, Supplier shall notify Buyer's procurement contact within twenty-four (24) hours of becoming aware of the potential delay, including the anticipated new FOB date and cause of delay.
+
+3. ON-TIME DELIVERY PERFORMANCE
+
+3.1 On-Time Delivery Target: Supplier shall achieve an on-time FOB export rate of no less than ninety-two percent (92%) measured monthly. "On-time" means the cargo is available at the Wuhan port of export within plus or minus five (5) calendar days of the FOB date committed in the Purchase Order acknowledgment.
+
+3.2 Monthly Measurement: On-time delivery rate is calculated as: (Line items FOB on time / Total line items due for FOB in the month) x 100.
+
+3.3 Performance Reporting: Supplier shall provide Buyer with a monthly on-time delivery report by the third (3rd) business day of the following month, detailing each line item, actual FOB date, committed FOB date, variance in days, and root cause analysis for any late deliveries.
+
+3.4 Improvement Plans: If Supplier's on-time delivery rate falls below 85% in any calendar month, Supplier shall submit a written performance improvement plan within seven (7) business days. The plan must include root cause analysis, corrective actions, and a timeline for returning to target performance.
+
+4. QUALITY PERFORMANCE STANDARDS
+
+4.1 Defect Rate Target: Supplier shall maintain an incoming defect rate of no greater than eight hundred (800) parts per million (0.08%) for sensors and actuators, and no greater than five hundred (500) parts per million (0.05%) for servo motors, measured on a rolling three-month basis at Buyer's incoming inspection.
+
+4.2 Functional Testing: All servo motors and precision actuators shall undergo 100% functional testing at Supplier's facility prior to shipment. Test records shall be retained for a minimum of three (3) years and made available to Buyer upon request.
+
+4.3 Dimensional Inspection: Supplier shall perform dimensional inspection on a statistical sampling basis (AQL 1.0, Level II) for all precision-machined components. Sample inspection reports shall accompany each shipment.
+
+4.4 Traceability: All Products shall carry unique serial numbers or lot codes traceable to raw material certificates, production batch records, and inspection results. Traceability data shall be provided to Buyer upon request within five (5) business days.
+
+5. RETURNS AND WARRANTY — RMA PROCESS
+
+5.1 Warranty Period: Supplier warrants all Products against defects in materials and workmanship for a period of twenty-four (24) months from the date of delivery to Buyer's facility, or eighteen (18) months from first use in Buyer's products, whichever occurs first.
+
+5.2 RMA Authorization: To initiate a return, Buyer must submit an RMA (Return Material Authorization) request to Supplier's quality team at quality@yangtze-precision.com, including Purchase Order number, part number, quantity, serial or lot numbers, description of defect or non-conformance, and supporting photos or test data where available.
+
+5.3 RMA Response Window: Supplier shall respond to all RMA requests within fifteen (15) calendar days of receipt, either (a) approving the RMA and issuing an RMA authorization number, or (b) requesting additional information or providing a technical justification for denial. Unanswered RMA requests after fifteen (15) days shall be deemed approved.
+
+5.4 Return Shipping: Upon RMA approval, Buyer shall ship the returned Products to Supplier's designated facility using Supplier's preferred carrier account. Supplier shall bear all return shipping costs for warranted defects. Buyer shall bear return shipping costs for Products returned for reasons other than defect (e.g., incorrect order, excess inventory).
+
+5.5 Disposition Timeline: Upon receipt of returned Products, Supplier shall complete failure analysis and provide Buyer with a written disposition report within twenty-one (21) calendar days. Disposition options include: (a) replacement with new Products, (b) repair and return, or (c) credit to Buyer's account at contracted unit price.
+
+5.6 Replacement Lead Time: Replacement Products shall be shipped within eight (8) weeks of RMA receipt for standard items, consistent with standard lead time commitments in Section 2.1.
+
+5.7 Epidemic Failure: If Buyer identifies a systemic failure mode affecting more than two percent (2%) of Products from a single production lot, Supplier shall treat the matter as an epidemic failure, bear all costs of analysis and replacement across the affected lot, and provide a corrective action report within thirty (30) days.
+
+6. PENALTY PROVISIONS
+
+6.1 On-Time Delivery Penalties: If Supplier's on-time FOB rate falls below the 92% target in any calendar month, the following credits apply:
+   (a) 88–91.9%: Credit of 0.5% of the total monthly Purchase Order value
+   (b) 83–87.9%: Credit of 1.5% of the total monthly Purchase Order value
+   (c) Below 83%: Credit of 3.0% of the total monthly Purchase Order value plus Buyer's right to dual-source without restriction for the following quarter
+
+6.2 Quality Penalty: If incoming defect rate exceeds 2,000 PPM in any rolling three-month period, Supplier shall bear 100% of Buyer's incoming inspection costs for the affected Products for the following quarter.
+
+6.3 Late RMA Response: For each RMA request not responded to within the 15-day window, Buyer may assess a $500 USD administrative fee per incident, up to a maximum of $5,000 USD per calendar quarter.
+
+7. ESCALATION PROCEDURE
+
+7.1 Level 1 — Buyer Procurement Coordinator to Supplier Account Manager. Response within one (1) business day. Issues: individual delayed shipments, invoice discrepancies, documentation errors.
+
+7.2 Level 2 — Buyer Supply Chain Manager to Supplier Sales Director. Response within two (2) business days. Issues: monthly on-time delivery below 88%, defect rate exceeding 800 PPM, lead time extension requests, unresolved RMAs over 30 days.
+
+7.3 Level 3 — Buyer VP Global Procurement to Supplier President. Response within three (3) business days. Issues: force majeure declaration, systemic quality failure, regulatory compliance breach, sustained performance below contracted targets for two consecutive months.
+
+8. SUPPLY DISRUPTION PROTOCOL
+
+8.1 Early Warning: Supplier shall notify Buyer within forty-eight (48) hours of identifying any condition that is likely to result in a supply disruption, including raw material shortages, production equipment failures, labor disputes, or geopolitical events affecting export operations.
+
+8.2 Alternate Supply Authorization: In the event of a Supplier-declared or Buyer-identified disruption likely to cause delays exceeding thirty (30) days, Buyer is authorized to source affected Products from alternate suppliers without penalty or breach of the exclusivity provisions of the Master Supply Agreement, for the duration of the disruption plus sixty (60) days.
+
+9. PERFORMANCE REVIEW CADENCE
+
+9.1 Monthly: Supplier submits on-time delivery report and quality dashboard to Buyer's procurement team.
+9.2 Quarterly: Joint review call between Buyer Supply Chain Manager and Supplier Sales Director covering delivery performance, quality trends, upcoming demand changes, and open RMAs.
+9.3 Annual: Executive-level review covering contract performance, pricing, technology roadmap, and SLA target updates.
+
+10. EFFECTIVE DATE
+
+This SLA is effective as of March 1, 2024, and shall remain in effect for the duration of Master Supply Agreement MSA-2024-YPC-002, subject to annual review per Section 9.3.
+
+ACKNOWLEDGED AND AGREED:
+
+ROCKWELL AUTOMATION, INC.                    YANGTZE PRECISION COMPONENTS CO., LTD.
+By: _______________________                  By: _______________________
+Name: Sarah K. Lindqvist                     Name: Wang Jianming
+Title: Director, Supply Chain Operations     Title: VP, Sales & Customer Relations
+Date: March 1, 2024                          Date: March 1, 2024

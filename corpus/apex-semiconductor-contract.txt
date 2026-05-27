@@ -1,0 +1,129 @@
+MASTER SUPPLY AGREEMENT
+
+Agreement No.: MSA-2024-APX-001
+Effective Date: January 1, 2024
+Expiration Date: December 31, 2026
+
+PARTIES
+
+This Master Supply Agreement ("Agreement") is entered into as of the Effective Date by and between:
+
+Rockwell Automation, Inc., a Delaware corporation with its principal place of business at 1201 South Second Street, Milwaukee, Wisconsin 53204 ("Buyer")
+
+and
+
+Apex Semiconductor Co., Ltd., a corporation organized under the laws of Taiwan with its principal place of business at 18 Hsinchu Science Park Road, Hsinchu City, Taiwan 300 ("Supplier").
+
+1. DEFINITIONS
+
+1.1 "Products" means the semiconductors, microcontrollers, programmable logic controllers (PLC) chipsets, and related integrated circuits described in Exhibit A, as may be amended by mutual written agreement.
+
+1.2 "Specifications" means the technical specifications, drawings, and performance standards for each Product as set forth in Exhibit B.
+
+1.3 "Purchase Order" means a written or electronic order issued by Buyer to Supplier for the purchase of Products under this Agreement.
+
+1.4 "Delivery Date" means the date specified in a Purchase Order by which Supplier must deliver the Products to the designated delivery location.
+
+2. SUPPLY OBLIGATIONS
+
+2.1 Supplier agrees to manufacture and supply Products to Buyer in accordance with the terms of this Agreement and applicable Purchase Orders. Supplier shall maintain sufficient production capacity to fulfill Buyer's forecasted demand as communicated in rolling 26-week forecasts provided by Buyer on a monthly basis.
+
+2.2 Supplier shall not, without prior written consent from Buyer, (a) discontinue or materially alter any Product, (b) change manufacturing processes, materials, or production locations in a manner that affects Product performance or compliance, or (c) qualify a replacement component that substitutes for a Product under this Agreement.
+
+2.3 Buyer is under no obligation to purchase any minimum quantity of Products except as specified in a signed Purchase Order.
+
+3. PRICING AND PAYMENT TERMS
+
+3.1 Pricing for Products shall be as set forth in Exhibit A. Prices are fixed for the initial twelve (12) months of this Agreement. Thereafter, either party may request a price review upon ninety (90) days written notice. Price increases shall not exceed the year-over-year change in the Taiwan Producer Price Index for Electronic Components.
+
+3.2 Payment Terms: Net 45 days from the date of Buyer's receipt of a correct and undisputed invoice. Invoices shall reference the applicable Purchase Order number.
+
+3.3 Supplier shall submit invoices electronically to Buyer's accounts payable portal. Disputed invoice amounts shall be communicated in writing within fifteen (15) days of receipt.
+
+3.4 Late payments shall accrue interest at the lower of 1.0% per month or the maximum rate permitted by applicable law.
+
+4. DELIVERY AND TITLE
+
+4.1 All Products shall be delivered DAP (Delivered at Place) to Buyer's designated facility in Milwaukee, Wisconsin, USA, per Incoterms 2020, unless otherwise specified in a Purchase Order.
+
+4.2 Title and risk of loss shall transfer to Buyer upon delivery at the named place of destination.
+
+4.3 Supplier shall pack and label all Products in accordance with Buyer's packaging specifications set forth in Exhibit C. All shipments shall include a packing list, certificate of conformance, and country of origin documentation.
+
+5. INTELLECTUAL PROPERTY
+
+5.1 Each party retains ownership of all intellectual property owned or developed prior to the effective date of this Agreement ("Background IP"). Nothing in this Agreement transfers ownership of Background IP from one party to the other.
+
+5.2 Any intellectual property developed by Supplier solely using Buyer's proprietary specifications, tooling, or funding ("Buyer-Funded Developments") shall be owned exclusively by Buyer. Supplier shall execute all documents reasonably necessary to perfect Buyer's ownership of such developments.
+
+5.3 Supplier grants Buyer a non-exclusive, royalty-free license to use Supplier's Background IP solely to the extent necessary to use the Products purchased under this Agreement.
+
+5.4 Supplier shall not incorporate any open-source software into Products intended for Buyer without prior written disclosure and consent.
+
+6. QUALITY AND INSPECTION
+
+6.1 Supplier warrants that all Products delivered under this Agreement shall (a) conform to the applicable Specifications, (b) be free from defects in material and workmanship, (c) be new and not refurbished or counterfeit, and (d) comply with all applicable laws, regulations, and industry standards including RoHS and REACH.
+
+6.2 Buyer reserves the right to inspect Products within thirty (30) days of receipt. Products failing inspection may be returned to Supplier at Supplier's expense. Supplier shall replace or credit rejected Products within twenty-one (21) days of receiving returned goods.
+
+6.3 Supplier shall maintain a quality management system certified to ISO 9001:2015 or equivalent throughout the term of this Agreement and shall provide evidence of current certification upon request.
+
+7. FORCE MAJEURE
+
+7.1 Neither party shall be liable for delays or failures in performance resulting from causes beyond that party's reasonable control, provided that the affected party (a) gives prompt written notice to the other party within five (5) business days of the occurrence of the force majeure event, (b) uses commercially reasonable efforts to mitigate the effects of such event, and (c) resumes performance as soon as reasonably practicable.
+
+7.2 Force majeure events under this Agreement include, but are not limited to: acts of God, earthquakes, typhoons, floods, fire, explosions, pandemics or public health emergencies declared by a recognized governmental authority, labor strikes not involving Supplier's own employees, and actions of governmental authorities that directly prohibit performance.
+
+7.3 Force majeure events under this Agreement expressly exclude: geopolitical events, trade disputes, tariff changes, import/export restrictions, economic sanctions, changes in market conditions, supplier insolvency, or currency fluctuations. Supplier bears the risk of these events and shall maintain contingency plans accordingly.
+
+7.4 If a force majeure event continues for more than sixty (60) consecutive days, either party may terminate the affected Purchase Orders without liability by providing written notice.
+
+8. CONFIDENTIALITY
+
+8.1 Each party agrees to maintain in strict confidence all Confidential Information received from the other party and to use such information solely for purposes of performing obligations under this Agreement.
+
+8.2 "Confidential Information" includes pricing, forecasts, specifications, technical data, business plans, and any information marked as confidential. Confidential Information does not include information that is publicly available through no breach of this Agreement.
+
+8.3 Confidentiality obligations survive termination of this Agreement for a period of five (5) years.
+
+9. AUDIT RIGHTS
+
+9.1 Buyer shall have the right, upon thirty (30) days written notice and no more than once per calendar year, to audit Supplier's facilities, quality records, compliance documentation, and financial records related to Products supplied under this Agreement.
+
+9.2 Audits shall be conducted during normal business hours and at Buyer's expense, except where audit findings reveal material non-compliance, in which case audit costs shall be borne by Supplier.
+
+10. TERM AND TERMINATION
+
+10.1 This Agreement shall be effective as of the Effective Date and shall continue through the Expiration Date unless earlier terminated.
+
+10.2 Either party may terminate this Agreement for convenience upon ninety (90) days written notice to the other party. Termination for convenience shall not affect obligations under outstanding Purchase Orders unless mutually agreed.
+
+10.3 Either party may terminate this Agreement immediately upon written notice if the other party (a) materially breaches this Agreement and fails to cure such breach within thirty (30) days of written notice, (b) becomes insolvent or makes an assignment for the benefit of creditors, or (c) ceases to conduct business in the ordinary course.
+
+11. LIMITATION OF LIABILITY
+
+11.1 Neither party shall be liable to the other for indirect, incidental, consequential, special, or punitive damages arising out of or related to this Agreement, even if advised of the possibility of such damages.
+
+11.2 Supplier's total cumulative liability to Buyer under this Agreement shall not exceed the total amounts paid by Buyer to Supplier in the twelve (12) months preceding the event giving rise to the claim.
+
+12. GOVERNING LAW AND DISPUTE RESOLUTION
+
+12.1 This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to its conflict of laws principles.
+
+12.2 Any dispute arising under this Agreement shall first be submitted to senior management of both parties for good-faith negotiation for a period of thirty (30) days. If unresolved, disputes shall be submitted to binding arbitration under the ICC Rules of Arbitration in Chicago, Illinois.
+
+13. GENERAL PROVISIONS
+
+13.1 This Agreement, together with all Exhibits, constitutes the entire agreement between the parties with respect to its subject matter and supersedes all prior agreements and understandings.
+
+13.2 This Agreement may not be amended except by a written instrument signed by authorized representatives of both parties.
+
+13.3 Neither party may assign this Agreement without the prior written consent of the other party, except to an affiliate or in connection with a merger or acquisition.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+ROCKWELL AUTOMATION, INC.                    APEX SEMICONDUCTOR CO., LTD.
+By: _______________________                  By: _______________________
+Name: Michael R. Thornton                    Name: Chen Wei-Lin
+Title: VP, Global Procurement                Title: Chief Commercial Officer
+Date: January 1, 2024                        Date: January 1, 2024

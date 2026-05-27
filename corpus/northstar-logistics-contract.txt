@@ -1,0 +1,112 @@
+FREIGHT AND LOGISTICS SERVICES AGREEMENT
+
+Agreement No.: LSA-2024-NSL-003
+Effective Date: February 1, 2024
+Expiration Date: January 31, 2027
+
+PARTIES
+
+This Freight and Logistics Services Agreement ("Agreement") is entered into by and between:
+
+Rockwell Automation, Inc., a Delaware corporation with its principal place of business at 1201 South Second Street, Milwaukee, Wisconsin 53204 ("Customer")
+
+and
+
+NorthStar Logistics, Inc., a corporation organized under the laws of the State of Illinois with its principal place of business at 455 North Cityfront Plaza Drive, Chicago, Illinois 60611 ("Carrier").
+
+1. SCOPE OF SERVICES
+
+1.1 Carrier agrees to provide Customer with the following logistics and freight services as ordered by Customer from time to time:
+
+   (a) International ocean freight management from Asian and European ports to US ports of entry (Los Angeles, Long Beach, Chicago, Milwaukee);
+   (b) US domestic over-the-road (OTR) freight services between ports of entry and Customer's facilities;
+   (c) Customs brokerage and import clearance services;
+   (d) Freight forwarding and documentation management;
+   (e) Warehousing and cross-dock services at Carrier's Chicago-area distribution hub;
+   (f) Expedited air freight arrangements upon Customer's request.
+
+1.2 Service Requests: Customer shall submit shipping requests through Carrier's online portal or by electronic data interchange (EDI) at least five (5) business days prior to required cargo pickup for domestic shipments and at least ten (10) business days prior to vessel booking cutoff for international shipments.
+
+2. FREIGHT TERMS AND INCOTERMS
+
+2.1 For all inbound international shipments arranged by Carrier on Customer's behalf, Carrier shall coordinate delivery on DDP (Delivered Duty Paid) terms per Incoterms 2020 to Customer's specified delivery locations within the continental United States, unless Customer specifies alternate Incoterms for a specific shipment.
+
+2.2 Under DDP terms, Carrier shall be responsible for all freight costs, export and import customs duties, taxes, and delivery to the named destination. Customer shall be invoiced for all DDP costs at agreed rates as set forth in Exhibit A (Rate Schedule).
+
+2.3 For any shipments where Customer elects terms other than DDP, the applicable Incoterms shall be specified in the shipment request and confirmed in Carrier's shipment acceptance.
+
+3. RATES AND PAYMENT
+
+3.1 Freight rates are set forth in the Rate Schedule (Exhibit A), which shall be reviewed and updated semi-annually. Current rate categories include: full container load (FCL) ocean rates by origin port and commodity type, less-than-container load (LCL) rates, domestic OTR rates by lane, customs brokerage fees, and warehousing rates.
+
+3.2 Fuel Surcharge: A fuel surcharge shall be applied per the industry-standard DAT Fuel Surcharge Index, updated monthly. Current applicable fuel surcharge percentage is set forth in Exhibit A.
+
+3.3 Payment Terms: Customer shall pay all undisputed invoices within thirty (30) days of invoice date. Invoices shall be submitted within ten (10) business days of delivery completion.
+
+3.4 Invoice Disputes: Customer shall notify Carrier in writing of any disputed invoice amounts within twenty (20) days of receipt. Undisputed portions shall be paid by the due date. Disputed amounts shall be resolved through good-faith negotiation within thirty (30) days.
+
+4. LIABILITY AND INSURANCE
+
+4.1 Carrier's liability for loss or damage to cargo in its care, custody, and control shall be limited to the lesser of (a) the actual invoice value of the lost or damaged goods, or (b) USD $50 per kilogram of gross weight of the affected cargo, unless Customer has declared excess value and paid applicable excess value charges.
+
+4.2 Carrier shall maintain the following minimum insurance coverage throughout the term of this Agreement:
+   (a) Commercial General Liability: $5,000,000 per occurrence;
+   (b) Cargo Legal Liability: $2,000,000 per occurrence;
+   (c) Errors & Omissions (Freight Forwarder's Liability): $1,000,000 per claim;
+   (d) Workers' Compensation: Statutory limits.
+
+4.3 Customer shall maintain cargo insurance covering shipments from point of origin to Customer's facility at replacement value. Customer shall provide evidence of insurance upon Carrier's request.
+
+4.4 Neither party shall be liable for indirect, consequential, special, or punitive damages arising from this Agreement, including production downtime caused by delayed shipments.
+
+5. FORCE MAJEURE
+
+5.1 Carrier shall not be liable for delays or failure to perform caused by events beyond Carrier's reasonable control, provided Carrier gives Customer written notice within forty-eight (48) hours of the onset of the event and provides regular status updates throughout its duration.
+
+5.2 Force majeure events covered under this Agreement include: acts of God, hurricanes, tornadoes, earthquakes, floods, pandemics or public health emergencies declared by governmental authority, port closures or congestion declared by port authority or government order, labor strikes or work stoppages at ports or among Carrier's subcontractors (not involving Carrier's own direct employees), government-imposed trade embargoes or sanctions that directly prohibit transit, and severe weather events that render transportation routes impassable.
+
+5.3 Port Congestion Protocol: In the event of declared port congestion at any major US port of entry affecting Customer's shipments, Carrier shall within forty-eight (48) hours present Customer with (a) estimated delay duration, (b) available alternate port routing options with cost and transit time impacts, and (c) Carrier's recommendation. Customer retains sole authority to select the routing approach.
+
+5.4 If a force majeure event is expected to cause delivery delays exceeding fifteen (15) business days, Customer may, without penalty, arrange for alternate carriers to handle affected shipments for the duration of the event.
+
+6. CUSTOMS COMPLIANCE
+
+6.1 Carrier, acting as Customer's licensed customs broker, shall use commercially reasonable efforts to ensure accurate and timely customs filings in compliance with U.S. Customs and Border Protection (CBP) requirements.
+
+6.2 Customer shall provide Carrier with accurate, complete, and timely shipping documentation, including commercial invoices, packing lists, certificates of origin, and any required import licenses. Carrier shall not be liable for customs delays, penalties, or seizures resulting from Customer's provision of inaccurate or incomplete documentation.
+
+6.3 Importer Security Filing (ISF): For all ocean freight shipments, Carrier shall file the required ISF (10+2) at least twenty-four (24) hours prior to vessel loading. Customer shall provide required data elements at least seventy-two (72) hours prior to vessel cutoff.
+
+6.4 Trade Compliance Sanctions Screening: Carrier shall screen all shipments against applicable denied party lists and OFAC sanctions lists prior to booking. Carrier shall notify Customer immediately if any shipment or counterparty triggers a sanctions match.
+
+7. PERFORMANCE STANDARDS
+
+7.1 Transit Time Commitments: Carrier commits to the transit time standards in Exhibit B (Transit Time Schedule) for major trade lanes. Carrier shall notify Customer within twenty-four (24) hours of any anticipated transit time deviation exceeding two (2) business days.
+
+7.2 On-Time Delivery Rate: Carrier commits to an on-time delivery rate of no less than ninety percent (90%) for domestic OTR shipments, measured as delivery within the delivery window specified in the shipment request.
+
+7.3 Shipment Visibility: Carrier shall provide end-to-end shipment tracking via its online portal, with milestone updates at: cargo pickup, origin port departure, vessel departure, destination port arrival, customs clearance, and final delivery.
+
+8. TERM AND TERMINATION
+
+8.1 This Agreement shall be effective from the Effective Date through the Expiration Date.
+
+8.2 Either party may terminate this Agreement for convenience upon sixty (60) days written notice. Outstanding shipments in transit at the time of termination notice shall be completed under the terms of this Agreement.
+
+8.3 Customer may terminate this Agreement immediately for cause upon written notice if Carrier (a) loses required operating licenses or authority, (b) fails to maintain required insurance, (c) commits a material breach not cured within thirty (30) days of written notice, or (d) becomes insolvent.
+
+9. GOVERNING LAW
+
+This Agreement shall be governed by the laws of the State of Illinois. Any disputes not resolved by negotiation within thirty (30) days shall be resolved through binding arbitration in Chicago, Illinois under the AAA Commercial Arbitration Rules.
+
+10. ENTIRE AGREEMENT
+
+This Agreement, together with all Exhibits, is the complete agreement between the parties regarding logistics and freight services and supersedes all prior arrangements and representations.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+ROCKWELL AUTOMATION, INC.                    NORTHSTAR LOGISTICS, INC.
+By: _______________________                  By: _______________________
+Name: Michael R. Thornton                    Name: Patricia A. Kowalski
+Title: VP, Global Procurement                Title: Senior VP, Enterprise Accounts
+Date: February 1, 2024                       Date: February 1, 2024

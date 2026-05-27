@@ -1,0 +1,133 @@
+SUPPLIER COMPLIANCE AND SUSTAINABILITY DECLARATION
+
+Document Reference: COMP-2024-EMS-004
+Supplier: EuroMet Steel GmbH
+Prepared By: EuroMet Steel GmbH — Compliance & Sustainability Division
+Submitted To: Rockwell Automation, Inc. — Global Supplier Compliance Program
+Reporting Period: Calendar Year 2024
+Date of Submission: January 31, 2024
+Next Scheduled Submission: January 31, 2025
+
+1. SUPPLIER IDENTIFICATION
+
+Legal Name: EuroMet Steel GmbH
+Registered Address: Stahlwerksstraße 42, 45143 Essen, North Rhine-Westphalia, Germany
+VAT Registration Number: DE 281 945 302
+Dun & Bradstreet (DUNS) Number: 34-891-2210
+Primary Contact — Compliance: Dr. Ingrid Hoffmann, Director of Regulatory Affairs, ihoffmann@euromet-steel.de
+Primary Contact — Commercial: Klaus Bergmann, VP Sales (Industrial Automation), kbergmann@euromet-steel.de
+
+Products Supplied to Rockwell Automation: High-strength structural steel, precision cold-rolled steel sheet, specialty steel alloys for industrial enclosures and chassis components, and custom steel fabrications per Rockwell's engineering specifications.
+
+2. QUALITY MANAGEMENT SYSTEM CERTIFICATION
+
+2.1 ISO 9001:2015 Certification:
+EuroMet Steel GmbH holds a current ISO 9001:2015 quality management system certification covering the design, manufacture, processing, and supply of steel products and custom steel fabrications.
+
+Certifying Body: TÜV Rheinland AG, Cologne, Germany
+Certificate Number: TÜV-ISO-9001-2024-EMS-00441
+Certificate Issue Date: March 15, 2024
+Certificate Expiration Date: March 14, 2027
+Surveillance Audit Schedule: Annual, conducted by TÜV Rheinland
+Most Recent Surveillance Audit Date: March 15, 2024
+Audit Result: Zero major non-conformances. Two minor non-conformances identified (calibration record documentation gaps in Plant 2 finishing line), both resolved and closed within thirty (30) days of audit.
+
+2.2 Additional Certifications:
+   - ISO 14001:2015 (Environmental Management): Certified, TÜV Rheinland, valid through March 2027
+   - ISO 45001:2018 (Occupational Health & Safety): Certified, TÜV Rheinland, valid through March 2027
+   - EN 10204 Type 3.1 Material Test Certificates: Provided with all steel product shipments
+   - CE Marking: Applicable structural steel products carry CE marking per EU Construction Products Regulation No. 305/2011
+
+3. REACH COMPLIANCE
+
+3.1 REACH (Registration, Evaluation, Authorisation and Restriction of Chemicals) Regulation (EC) No 1907/2006:
+EuroMet Steel GmbH confirms full compliance with the European REACH Regulation for all products supplied to Rockwell Automation.
+
+3.2 Substance of Very High Concern (SVHC) Disclosure:
+EuroMet Steel GmbH confirms that none of the steel products supplied to Rockwell Automation contain Substances of Very High Concern (SVHCs) on the REACH Candidate List at concentrations exceeding 0.1% by weight (w/w) in any article, as of the current ECHA Candidate List version dated January 2024.
+
+3.3 REACH Registration Status:
+All chemical substances used in EuroMet Steel's manufacturing processes that require registration under REACH (volumes >1 tonne/year for EU-based manufacturers) are registered with the European Chemicals Agency (ECHA). Registration dossiers are current and compliant with the most recent ECHA guidance documents.
+
+3.4 RoHS Compliance:
+Products supplied to Rockwell Automation comply with Directive 2011/65/EU (RoHS 2) on the restriction of the use of certain hazardous substances in electrical and electronic equipment, where applicable. EuroMet Steel maintains RoHS declarations of conformity for all applicable product lines.
+
+4. CONFLICT MINERALS POLICY AND REPORTING
+
+4.1 Policy Statement:
+EuroMet Steel GmbH is committed to responsible sourcing of minerals and materials used in our products. We do not knowingly source minerals from conflict-affected and high-risk areas (CAHRAs) as defined by the OECD Due Diligence Guidance for Responsible Supply Chains of Minerals from Conflict-Affected and High-Risk Areas.
+
+4.2 Dodd-Frank Act Compliance:
+Although EuroMet Steel GmbH is a German company not directly subject to Section 1502 of the U.S. Dodd-Frank Wall Street Reform and Consumer Protection Act, we support our customers' compliance obligations by conducting and reporting conflict minerals due diligence consistent with Dodd-Frank requirements.
+
+4.3 Conflict Minerals in Scope:
+The following conflict minerals (3TG) are assessed in EuroMet Steel's supply chain as potentially present in steel manufacturing processes:
+   - Tin (Sn): Used in tin-coated steel products. Sources verified through smelter/refiner assessment.
+   - Tungsten (W): Present in specialty steel alloys. Sourcing confirmed from non-conflict-affected regions.
+   - Tantalum (Ta): Not used in EuroMet Steel's manufacturing processes. Not applicable.
+   - Gold (Au): Not used in EuroMet Steel's manufacturing processes. Not applicable.
+
+4.4 Due Diligence Process:
+EuroMet Steel conducts annual conflict minerals due diligence through:
+   (a) Supplier survey using the Responsible Minerals Initiative (RMI) Conflict Minerals Reporting Template (CMRT), Version 6.01;
+   (b) Cross-referencing identified smelters/refiners against the RMI's Responsible Minerals Assurance Process (RMAP) conformant smelter list;
+   (c) Escalation process for any unverified or non-conformant smelters.
+
+4.5 2023 Due Diligence Findings:
+Survey response rate from direct suppliers: 94%. All identified smelters and refiners for tin and tungsten in EuroMet Steel's supply chain are RMAP conformant or have active RMAP assessments in progress. No conflict-affected sourcing was identified.
+
+4.6 Conflict Minerals Report:
+EuroMet Steel provides an annual Conflict Minerals Report to Rockwell Automation in the CMRT format by January 31 of each year covering the prior calendar year. The 2023 CMRT is attached to this declaration as Appendix A.
+
+5. CARBON FOOTPRINT AND SUSTAINABILITY REPORTING
+
+5.1 Greenhouse Gas Emissions:
+EuroMet Steel GmbH reports greenhouse gas emissions in accordance with the GHG Protocol Corporate Standard. Emissions data for calendar year 2023:
+
+   Scope 1 (Direct emissions — combustion, process): 48,200 tonnes CO2e
+   Scope 2 (Indirect emissions — purchased electricity): 31,500 tonnes CO2e (market-based method)
+   Scope 3 (Value chain emissions — partial): Under assessment; upstream raw materials estimated at 185,000 tonnes CO2e
+
+5.2 Emission Intensity:
+Carbon intensity per tonne of finished steel produced: 0.82 tonnes CO2e/tonne (2023), compared to 0.89 tonnes CO2e/tonne (2022), representing an 8% year-over-year improvement.
+
+5.3 Decarbonization Commitments:
+EuroMet Steel has committed to the following emission reduction targets:
+   (a) Reduce Scope 1 and Scope 2 absolute emissions by 30% by 2030 relative to a 2020 baseline;
+   (b) Achieve carbon neutrality for Scope 1 and 2 by 2045;
+   (c) Transition to 60% renewable electricity by 2028 through Power Purchase Agreements with wind energy providers in North Rhine-Westphalia.
+
+5.4 Green Steel Initiative:
+EuroMet Steel is investing €180 million through 2028 in electric arc furnace (EAF) technology upgrades to shift from blast furnace production, which will reduce process emissions by approximately 65% for production volumes transitioned to EAF. First EAF unit commissioning is planned for Q3 2026.
+
+5.5 Supplier Carbon Data Availability:
+EuroMet Steel can provide product-level carbon footprint data (PCF) for standard product lines upon request, in accordance with the WorldSteel methodology for steel product carbon footprint calculation. PCF data for custom fabrications can be provided within thirty (30) business days of request.
+
+6. AUDIT SCHEDULE AND HISTORY
+
+6.1 Scheduled Audit Program:
+Rockwell Automation conducts annual compliance audits of EuroMet Steel's primary manufacturing facility in Essen, Germany. Audits cover quality management system compliance, environmental management, conflict minerals due diligence, and supply chain traceability.
+
+6.2 Audit History:
+   - February 2023: Annual compliance audit conducted by Rockwell Automation's Global Supplier Quality team. Result: Satisfactory. One observation noted (conflict minerals CMRT response rate below 90% target). Corrective action completed by June 2023.
+   - February 2022: Annual compliance audit. Result: Satisfactory. No significant findings.
+   - February 2021: Annual compliance audit. Result: Satisfactory. No significant findings.
+
+6.3 Next Scheduled Audit: February 2025.
+
+6.4 Audit Access: EuroMet Steel agrees to provide Rockwell Automation's authorized representatives with access to its Essen manufacturing facility, relevant production records, quality documentation, and key personnel during scheduled audits, subject to fourteen (14) days advance notice and execution of EuroMet Steel's standard visitor non-disclosure agreement.
+
+7. CERTIFICATION AND AUTHORIZATION
+
+I, the undersigned, certify that the information contained in this Supplier Compliance and Sustainability Declaration is accurate and complete to the best of my knowledge and belief, and that EuroMet Steel GmbH is committed to maintaining the compliance standards described herein throughout our supply relationship with Rockwell Automation.
+
+Dr. Ingrid Hoffmann
+Director of Regulatory Affairs
+EuroMet Steel GmbH
+Date: January 31, 2024
+
+Countersigned by:
+Klaus Bergmann
+VP Sales, Industrial Automation
+EuroMet Steel GmbH
+Date: January 31, 2024

@@ -1,0 +1,121 @@
+MASTER SUPPLY AGREEMENT
+
+Agreement No.: MSA-2024-YPC-002
+Effective Date: March 1, 2024
+Expiration Date: February 28, 2027
+
+PARTIES
+
+This Master Supply Agreement ("Agreement") is entered into as of the Effective Date by and between:
+
+Rockwell Automation, Inc., a Delaware corporation with its principal place of business at 1201 South Second Street, Milwaukee, Wisconsin 53204 ("Buyer")
+
+and
+
+Yangtze Precision Components Co., Ltd., a corporation organized under the laws of the People's Republic of China with its principal place of business at 88 Yangtze Industrial Parkway, Wuhan, Hubei Province, China 430000 ("Supplier").
+
+1. DEFINITIONS
+
+1.1 "Products" means the industrial sensors, electromechanical actuators, servo motors, and motion control components described in Exhibit A, as may be updated by written amendment.
+
+1.2 "Specifications" means the technical performance standards and dimensional drawings for each Product set forth in Exhibit B.
+
+1.3 "Purchase Order" means a written or electronic order placed by Buyer specifying Products, quantities, unit prices, and required delivery dates.
+
+2. SUPPLY OBLIGATIONS
+
+2.1 Supplier shall manufacture and supply Products to Buyer in accordance with this Agreement and all applicable Purchase Orders. Supplier represents that it has, and shall maintain, sufficient manufacturing capacity, skilled labor, and raw material supply chains to fulfill Buyer's demand as projected in Buyer's rolling twenty-four (24) week demand forecast.
+
+2.2 Supplier shall provide written notification to Buyer at least sixty (60) days in advance of any planned changes to manufacturing processes, materials, facility locations, or key sub-suppliers that could affect Product quality, performance, or lead time.
+
+2.3 Minimum Order Quantities: Minimum order quantities per Product SKU are as defined in Exhibit A. Buyer agrees not to submit Purchase Orders below the stated minimums without prior written agreement from Supplier.
+
+3. PRICING AND PAYMENT TERMS
+
+3.1 Unit pricing for all Products is set forth in Exhibit A and is denominated in United States Dollars (USD). All payments under this Agreement shall be made in USD regardless of currency fluctuations between USD and the Chinese Renminbi.
+
+3.2 Payment Terms: Net 30 days from the date of Buyer's receipt of a compliant invoice. Invoices shall be submitted electronically and shall include Purchase Order number, line item quantities, unit prices, and applicable harmonized tariff codes.
+
+3.3 Annual Price Adjustments: Either party may request a price adjustment effective January 1 of each calendar year upon ninety (90) days advance written notice. Adjustments shall be supported by documented cost data. Price increases shall not exceed five percent (5%) per year without Buyer's written consent.
+
+3.4 Currency Risk: Supplier bears all currency conversion risk. Buyer's payment obligation is satisfied upon transfer of the USD amount specified in the invoice to Supplier's designated USD bank account.
+
+4. DELIVERY TERMS
+
+4.1 All Products shall be delivered FOB (Free on Board) port of export, Wuhan, China, per Incoterms 2020, with Buyer arranging freight from the port of export to Buyer's facilities.
+
+4.2 Supplier shall provide advance shipment notification (ASN) at least seventy-two (72) hours prior to cargo departure, including shipment tracking information, bill of lading number, commercial invoice, and packing list.
+
+4.3 Export Documentation: Supplier is solely responsible for obtaining all necessary Chinese export licenses, customs clearances, and export documentation. Supplier shall provide country of origin certificates and conflict minerals declarations with each shipment.
+
+5. FORCE MAJEURE
+
+5.1 Neither party shall be in breach of this Agreement for delays or failures in performance caused directly by events or circumstances beyond that party's reasonable control, provided the affected party (a) notifies the other party in writing within seventy-two (72) hours of becoming aware of the event, (b) takes all commercially reasonable steps to minimize the impact and resume performance, and (c) provides weekly status updates until performance is restored.
+
+5.2 Force majeure events expressly covered under this Agreement include: natural disasters (earthquakes, floods, fires), pandemics or epidemics declared by the World Health Organization or a national government, labor strikes not involving Supplier's direct workforce, geopolitical events including trade sanctions, tariff impositions, export control changes, government-ordered facility shutdowns, and cross-border trade restrictions that directly prevent performance.
+
+5.3 The parties acknowledge that given Supplier's location in the People's Republic of China, geopolitical and regulatory events affecting cross-border trade between China and the United States are material risk factors. Supplier has disclosed this risk to Buyer and both parties accept this risk as a known condition of the Agreement.
+
+5.4 If a force majeure event persists for more than forty-five (45) consecutive days, Buyer may, at its sole discretion, (a) suspend affected Purchase Orders without penalty, (b) source affected Products from alternate suppliers for the duration of the event without liability to Supplier, or (c) terminate affected Purchase Orders upon written notice without cancellation fees.
+
+5.5 Force majeure does not excuse payment obligations for Products already delivered and accepted by Buyer prior to the force majeure event.
+
+6. INTELLECTUAL PROPERTY
+
+6.1 All intellectual property in the Products, including design rights, patents, and trade secrets, that existed prior to this Agreement remains the property of the originating party.
+
+6.2 Buyer-Specified Custom Products: For any Product developed to Buyer's custom specifications and funded in whole or in part by Buyer, Buyer shall own all resulting intellectual property. Supplier shall assign and transfer such rights to Buyer upon request.
+
+6.3 Supplier shall not use Buyer's name, logo, trademarks, or proprietary specifications in any marketing materials, public disclosures, or customer references without prior written consent from Buyer.
+
+7. QUALITY STANDARDS
+
+7.1 All Products shall conform to the Specifications in Exhibit B and shall be free from material defects in design (where Supplier is responsible for design), materials, and workmanship.
+
+7.2 Supplier shall maintain quality management system certification to ISO 9001:2015. Supplier shall provide Buyer with a copy of its current ISO certificate upon request.
+
+7.3 Inspection and Rejection: Buyer shall have forty-five (45) days from delivery to inspect Products and notify Supplier of any non-conformances. Non-conforming Products shall be returned to Supplier at Supplier's expense, and Supplier shall provide replacement Products or issue a credit within thirty (30) days of receiving the return notification.
+
+8. AUDIT RIGHTS
+
+8.1 Buyer shall have the right, upon thirty (30) days written advance notice, to conduct on-site audits of Supplier's manufacturing facilities in Wuhan, China, for the purposes of quality system audits, process compliance verification, and conflict minerals supply chain traceability audits.
+
+8.2 Audits shall be limited to once per calendar year unless a material quality failure or compliance issue has been identified, in which case Buyer may conduct an additional for-cause audit within ninety (90) days.
+
+8.3 Supplier shall provide Buyer's auditors with reasonable access to production records, quality documentation, raw material supplier records, and relevant personnel. Supplier may require auditors to sign a non-disclosure agreement prior to the audit.
+
+8.4 Audit costs shall be borne by Buyer for routine audits. If an audit reveals material non-compliance with this Agreement or applicable regulations, Supplier shall reimburse Buyer's reasonable audit costs.
+
+9. COMPLIANCE WITH LAWS
+
+9.1 Supplier shall comply with all applicable laws and regulations of the People's Republic of China and, to the extent applicable, of the United States, including but not limited to export control regulations, customs laws, environmental regulations, and labor laws.
+
+9.2 Conflict Minerals: Supplier shall implement a reasonable country of origin inquiry program for conflict minerals (tantalum, tin, tungsten, and gold) consistent with the OECD Due Diligence Guidance. Supplier shall provide an annual conflict minerals declaration upon request.
+
+9.3 Anti-Corruption: Supplier shall comply with applicable anti-corruption laws including the U.S. Foreign Corrupt Practices Act. Supplier shall not offer, pay, or authorize any improper payment to any government official in connection with this Agreement.
+
+10. TERM AND TERMINATION
+
+10.1 This Agreement shall commence on the Effective Date and expire on the Expiration Date unless renewed or earlier terminated.
+
+10.2 Either party may terminate this Agreement for convenience upon one hundred twenty (120) days written notice. Termination for convenience shall not relieve Supplier of obligations under outstanding accepted Purchase Orders.
+
+10.3 Buyer may terminate this Agreement for cause immediately upon written notice if Supplier (a) materially breaches this Agreement and fails to cure within thirty (30) days of written notice, (b) becomes subject to sanctions by the U.S. Office of Foreign Assets Control (OFAC), (c) is found to be using forced or child labor, or (d) is subject to a government-ordered suspension of export privileges.
+
+11. GOVERNING LAW
+
+11.1 This Agreement shall be governed by the laws of the State of Delaware, without reference to conflict of laws principles.
+
+11.2 The parties agree that any dispute shall first be addressed through good-faith executive-level negotiation for thirty (30) days. If unresolved, disputes shall be resolved through binding arbitration under the ICC International Court of Arbitration rules, with the seat of arbitration in Singapore and proceedings conducted in English.
+
+12. ENTIRE AGREEMENT
+
+This Agreement, together with all Exhibits, constitutes the complete and exclusive statement of the agreement between the parties regarding its subject matter and supersedes all prior negotiations, representations, and agreements.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+ROCKWELL AUTOMATION, INC.                    YANGTZE PRECISION COMPONENTS CO., LTD.
+By: _______________________                  By: _______________________
+Name: Michael R. Thornton                    Name: Liu Fang
+Title: VP, Global Procurement                Title: President & CEO
+Date: March 1, 2024                          Date: March 1, 2024
